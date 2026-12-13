@@ -17,7 +17,7 @@ world_flags_set:
   - "flag_f015_north_niche_prioritized"
   - "flag_f015_south_niche_prioritized"
 ai_assisted: true
-ai_role: "Nova（AI）依第 15 層既有設定、任務模板與第二幕數值曲線起草原創 NPC 與支線，待人類審校"
+ai_role: "Nova（AI）依第 15 層既有設定、任務模板與第二幕數值曲線起草原創 NPC 與支線，經 @bruceko 逐字審校後提交"
 human_curator: "@bruceko"
 ---
 
